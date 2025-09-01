@@ -1,0 +1,11 @@
+- [ ] 'a', 'an' & 'the' articles
+- [ ] 'I am', 'You are'
+- [ ] Personal belongings (I've got)
+- [ ] School items (This is/these are)
+- [ ] Technology items (Look at)
+- [ ] My home & house items (rooms and furniture)
+- [ ] Daily routines (and hygiene items)
+- [ ] Appearance (body parts and features, 'he is/she is/')
+- [ ] Friends & family (vocab only)
+- [ ] Life events 
+- [ ] City places (from bus stops to hospitals)
